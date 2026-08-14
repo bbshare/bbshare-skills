@@ -44,6 +44,12 @@ MP4；图片样例直接展示最终海报效果。
 
 ![小红书水果酸奶碗示例：火龙果酸奶碗食谱信息图](./xhs-food-card/examples/09-huolongguo-suannai-wan.png)
 
+### x-doodle-illustrator: X 推文涂鸦配图
+![](./x-doodle-illustrator/examples/01-ai-teammate.png)
+![](./x-doodle-illustrator/examples/02-real-workflow.png)
+![](./x-doodle-illustrator/examples/03-multi-bot.png)
+![](./x-doodle-illustrator/examples/04-always-on.png)
+
 ## 快速开始
 
 > 样例视频和图片使用 [Git LFS](https://git-lfs.com/) 管理。需要拉取完整媒体
