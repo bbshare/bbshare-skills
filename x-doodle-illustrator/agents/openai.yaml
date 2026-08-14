@@ -1,0 +1,4 @@
+interface:
+  display_name: "X 推文涂鸦配图"
+  short_description: "为单篇推文、Thread 和 X Article 规划并生成涂鸦配图"
+  default_prompt: "使用 $x-doodle-illustrator 为这篇推文规划并生成一套手机端可读的涂鸦配图。"

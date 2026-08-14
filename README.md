@@ -1,12 +1,12 @@
 # bbshare-skills：开源 AI Agent Skills
 
 一组面向 **Claude Code、Codex 和其他 AI Agent** 的可复用开源 Skills，专注于
-视频创作、短视频生产、视频下载、小红书内容和 AI 内容工作流。
+视频创作、短视频生产、视频下载、小红书内容、X 配图和 AI 内容工作流。
 
 This repository is a collection of reusable **AI agent skills** for Claude Code,
 Codex, and compatible coding agents. It focuses on video creation, short-form
-video production, video downloading, Xiaohongshu content, and practical AI
-content workflows.
+video production, video downloading, Xiaohongshu content, X visuals, and practical
+AI content workflows.
 
 > 项目持续更新中。每个技能都以独立目录维护，包含 `SKILL.md`，并可根据需要
 > 单独安装、修改和复用。
@@ -19,6 +19,7 @@ content workflows.
 | [`book-account-video`](./book-account-video/) | 读书账号短视频 | 制作抖音 / TikTok 风格的读书、书评和知识类短视频 |
 | [`video-download`](./video-download/) | 视频下载工具 | 下载抖音及其他 `yt-dlp` 支持平台的视频，并自动选择清晰度和合并音频 |
 | [`xhs-food-card`](./xhs-food-card/) | 小红书美食卡片 | 生成夏日甜品 / 零食海报、食材步骤、热量估算和小红书发帖文案 |
+| [`x-doodle-illustrator`](./x-doodle-illustrator/) | X 推文涂鸦配图 | 为单篇推文、Thread 和 X Article 规划并生成统一的涂鸦风格配图 |
 
 ## 示例效果 / Examples
 
@@ -95,6 +96,10 @@ cp -R bbshare-video ~/.claude/skills/
 帮我做一张杨枝甘露的小红书夏日美食卡片，包含做法、热量和发帖文案。
 ```
 
+```text
+使用 $x-doodle-illustrator 为这篇 Thread 生成 4 张场景化涂鸦配图，保持暖白纸张和黑色手绘线条风格。
+```
+
 部分技能也支持斜杠命令，例如 `/video-download` 和 `/xhs-food-card`。
 
 ## 技能详情
@@ -155,6 +160,25 @@ cp -R bbshare-video ~/.claude/skills/
 /xhs-food-card 芒果椰奶西米露
 ```
 
+### x-doodle-illustrator：X 推文涂鸦配图
+
+把一条推文、Thread、X Article 或一组文章要点转化为可直接用于 X 的涂鸦信息图。它会先判断每张图应该承担的功能，再生成 `shot-config.md` 和对应的图片文件。
+
+默认视觉系统包括：暖白纸张、黑色手绘线条、少量蓝色 / 橙色 / 红色强调、编辑插画感和手机端可读性。图片不只是装饰，而是分别承担冲突解释、机制拆解、数据对比、协作关系、流程过滤或结论隐喻等任务。
+
+格式规则：
+
+- 单篇推文：至少 1 张 16:9 图片
+- Thread：至少 2 张，并分布在不同推文节点
+- X Article：1 张严格 5:2 封面，加至少 1 张 16:9 内文图
+
+```text
+使用 $x-doodle-illustrator 为下面这段内容生成一套 Thread 配图：
+<粘贴推文、文章要点或新闻摘要>
+```
+
+技能目录只包含通用生成规则和 UI 元数据；最终图片会保存到当前项目的输出目录，不会把用户的文章内容、账号信息或登录凭据写入技能。
+
 ## 仓库结构
 
 ```text
@@ -166,6 +190,7 @@ bbshare-skills/
 ├── book-account-video/  # 读书账号短视频
 │   └── examples/         # 读书短视频样例
 ├── video-download/      # 视频下载
+├── x-doodle-illustrator/ # X 推文涂鸦配图
 └── xhs-food-card/       # 小红书美食卡片
     └── examples/         # 美食卡片样例
 ```
@@ -212,4 +237,4 @@ License information will be added as the project is prepared for public release.
 AI agent skills · Claude Code skills · Codex skills · open-source AI workflows ·
 video generation · explainer video · short-form video · book review video ·
 Douyin video · TikTok video · Xiaohongshu content · recipe card · yt-dlp video
-download · TTS · subtitles · ffmpeg
+download · X visuals · doodle illustration · infographic · TTS · subtitles · ffmpeg
