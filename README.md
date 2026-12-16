@@ -20,6 +20,7 @@ AI content workflows.
 | [`video-download`](./video-download/) | 视频下载工具 | 下载抖音及其他 `yt-dlp` 支持平台的视频，并自动选择清晰度和合并音频 |
 | [`xhs-food-card`](./xhs-food-card/) | 小红书美食卡片 | 生成夏日甜品 / 零食海报、食材步骤、热量估算和小红书发帖文案 |
 | [`x-doodle-illustrator`](./x-doodle-illustrator/) | X 推文涂鸦配图 | 为单篇推文、Thread 和 X Article 规划并生成统一的涂鸦风格配图 |
+| [`chinese-poetry-classroom`](./chinese-poetry-classroom/) | 水墨古诗课堂 | 制作小学古诗课件、注音朗读视频、跟读练习和小红书 / 抖音发布素材 |
 
 ## 示例效果 / Examples
 
@@ -49,6 +50,30 @@ MP4；图片样例直接展示最终海报效果。
 ![](./x-doodle-illustrator/examples/02-real-workflow.png)
 ![](./x-doodle-illustrator/examples/03-multi-bot.png)
 ![](./x-doodle-illustrator/examples/04-always-on.png)
+
+### chinese-poetry-classroom：小学古诗课堂视频
+
+以下案例来自 `chinese-poetry-classroom` 的开源字体版输出，包含课堂讲解、注音朗读和动画朗诵等适合课堂与家庭学习的素材。点击封面即可打开完整 MP4。
+
+#### 《悯农（其二）》
+
+[![《悯农（其二）》水墨古诗课堂视频示例](./chinese-poetry-classroom/examples/minong-qier/media/20261216/cover.jpg)](./chinese-poetry-classroom/examples/minong-qier/media/20261216/classroom.mp4)
+
+[课堂版](./chinese-poetry-classroom/examples/minong-qier/media/20261216/classroom.mp4) · [注音朗读](./chinese-poetry-classroom/examples/minong-qier/media/20261216/phonetic-reading.mp4) · [动画朗诵](./chinese-poetry-classroom/examples/minong-qier/media/20261216/animated-recitation.mp4)
+
+#### 《枫桥夜泊》
+
+[![《枫桥夜泊》水墨古诗课堂视频示例](./chinese-poetry-classroom/examples/fengqiao-yebo/media/20261216/cover.jpg)](./chinese-poetry-classroom/examples/fengqiao-yebo/media/20261216/classroom.mp4)
+
+[课堂版](./chinese-poetry-classroom/examples/fengqiao-yebo/media/20261216/classroom.mp4) · [注音朗读](./chinese-poetry-classroom/examples/fengqiao-yebo/media/20261216/phonetic-reading.mp4) · [水墨动画朗诵](./chinese-poetry-classroom/examples/fengqiao-yebo/media/20261216/ink-recitation.mp4)
+
+#### 《泊船瓜洲》
+
+[![《泊船瓜洲》水墨古诗课堂视频示例](./chinese-poetry-classroom/examples/bochuan-guazhou/media/20261216/cover.jpg)](./chinese-poetry-classroom/examples/bochuan-guazhou/media/20261216/classroom.mp4)
+
+[课堂版](./chinese-poetry-classroom/examples/bochuan-guazhou/media/20261216/classroom.mp4) · [注音朗读](./chinese-poetry-classroom/examples/bochuan-guazhou/media/20261216/phonetic-reading.mp4)
+
+更多文件、字幕、讲稿和课堂使用说明见 [`chinese-poetry-classroom/examples/`](./chinese-poetry-classroom/examples/)。
 
 ## 快速开始
 
@@ -185,6 +210,18 @@ cp -R bbshare-video ~/.claude/skills/
 
 技能目录只包含通用生成规则和 UI 元数据；最终图片会保存到当前项目的输出目录，不会把用户的文章内容、账号信息或登录凭据写入技能。
 
+### chinese-poetry-classroom：水墨古诗课堂
+
+用于制作小学语文古诗课件、注音朗读视频、节奏跟读、看图背诵和课堂互动内容。技能
+内置 lesson.json 数据格式、中文字体、时间轴生成、字幕、课堂讲稿、封面和发布文案
+流程，适合古诗教学视频、语文备课材料、亲子共读和古诗词短视频。
+
+```text
+请用 chinese-poetry-classroom 制作一期《望庐山瀑布》水墨古诗课，附注音朗读版和两平台文案。
+```
+
+详细安装、依赖和命令请见 [`chinese-poetry-classroom/README.md`](./chinese-poetry-classroom/README.md)。
+
 ## 仓库结构
 
 ```text
@@ -197,8 +234,10 @@ bbshare-skills/
 │   └── examples/         # 读书短视频样例
 ├── video-download/      # 视频下载
 ├── x-doodle-illustrator/ # X 推文涂鸦配图
-└── xhs-food-card/       # 小红书美食卡片
-    └── examples/         # 美食卡片样例
+├── xhs-food-card/       # 小红书美食卡片
+│   └── examples/         # 美食卡片样例
+└── chinese-poetry-classroom/ # 水墨古诗课堂
+    └── examples/         # 古诗课堂视频案例
 ```
 
 每个 Skill 的目录可以独立使用，通常包含：

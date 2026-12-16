@@ -1,0 +1,279 @@
+{
+  "title": "泊船瓜洲",
+  "grade": "六年级语文",
+  "era": "宋",
+  "author": "王安石",
+  "number": 3,
+  "date": "20261214",
+  "sources": [
+    {
+      "name": "统编语文六年级下册第116页",
+      "url": "https://v2.ykt.cbern.com.cn/65/document/9b3cb647df564793b9f232f366d0fd58/pdf.pdf#page=121",
+      "note": "核对原诗及地名。"
+    },
+    {
+      "name": "普通话注音参考",
+      "url": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/PingYin/stage2/KS2_15_pinyin.pdf",
+      "note": "本课取间 jiān、重 chóng、还 huán。"
+    }
+  ],
+  "lines": [
+    {
+      "text": "京口瓜洲一水间，",
+      "pinyin": "jīng kǒu guā zhōu yī shuǐ jiān",
+      "art": "art5.png",
+      "cuts": [
+        0.933,
+        1.872
+      ],
+      "audio": "a.mp3"
+    },
+    {
+      "text": "钟山只隔数重山。",
+      "pinyin": "zhōng shān zhǐ gé shù chóng shān",
+      "art": "art3.png",
+      "cuts": [
+        0.897,
+        1.718
+      ],
+      "audio": "b.mp3"
+    },
+    {
+      "text": "春风又绿江南岸，",
+      "pinyin": "chūn fēng yòu lǜ jiāng nán àn",
+      "art": "art2.png",
+      "cuts": [
+        1.4,
+        2.663
+      ],
+      "audio": "c.mp3"
+    },
+    {
+      "text": "明月何时照我还。",
+      "pinyin": "míng yuè hé shí zhào wǒ huán",
+      "art": "art4.png",
+      "cuts": [
+        0.95,
+        2.142
+      ],
+      "audio": "d.mp3"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "title",
+      "art": "art0.png",
+      "text": "风，你能看见吗？",
+      "effect": "river",
+      "motion": "petals",
+      "gap": 1.45,
+      "chapter": "听风",
+      "head": "风，你能看见吗？",
+      "audio": "listen.mp3"
+    },
+    {
+      "id": "port",
+      "art": "art0.png",
+      "text": "“泊船”的“泊”，意思是停船。瓜洲是长江北岸的一个渡口。",
+      "focus": "泊",
+      "motion": "petals",
+      "chapter": "读懂诗题",
+      "head": "读懂诗题",
+      "board": [
+        "泊船瓜洲",
+        "泊　停船",
+        "瓜洲　长江北岸的渡口"
+      ],
+      "audio": "port.mp3"
+    },
+    {
+      "id": "read",
+      "art": "art1.png",
+      "night": true,
+      "ripple": [
+        0.79,
+        0.55
+      ],
+      "glow": [
+        0.793,
+        0.15
+      ],
+      "motion": "river",
+      "chapter": "注音范读",
+      "audio": "author.mp3"
+    },
+    {
+      "id": "water",
+      "art": "art5.png",
+      "text": "这就是“一水间”。一水，指的就是长江。",
+      "motion": "river",
+      "effect": "river",
+      "focus": "一水",
+      "chapter": "一水与重山",
+      "head": "读懂“一水”",
+      "board": [
+        "京口瓜洲一水间",
+        "一水　长江"
+      ],
+      "audio": "water.mp3"
+    },
+    {
+      "id": "many",
+      "art": "art3.png",
+      "text": "数重山，是一层又一层的山。",
+      "focus": "数重山",
+      "motion": "petals",
+      "head": "数重山",
+      "board": [
+        "钟山只隔数重山",
+        "数重山　好几层山"
+      ],
+      "audio": "many.mp3"
+    },
+    {
+      "id": "blank",
+      "art": "art6.png",
+      "text": "现在，轮到你来当诗人。横线上，你会填哪个字？",
+      "gap": 2.8,
+      "seal": "猜",
+      "motion": "none",
+      "chapter": "给春风选字",
+      "head": "你来填个字",
+      "board": [
+        "春风又＿江南岸",
+        "到　过　还是别的字？"
+      ],
+      "audio": "blank.mp3"
+    },
+    {
+      "id": "green",
+      "art": "art6.png",
+      "text": "春风又绿江南岸。",
+      "focus": "绿",
+      "accent": "#116741",
+      "effect": "wind",
+      "reveal": "art2.png",
+      "delay": 1.44,
+      "duration": 3.04,
+      "gap": 1.7,
+      "motion": "none",
+      "head": "看见春风",
+      "board": [
+        "春风又绿江南岸"
+      ],
+      "audio": "green.mp3"
+    },
+    {
+      "id": "change",
+      "art": "art2.png",
+      "text": "一个“绿”字，让我们看见春风把江岸吹绿了。",
+      "motion": "petals",
+      "effect": "birds",
+      "head": "风带来什么变化",
+      "board": [
+        "绿",
+        "春风吹绿了江岸"
+      ],
+      "audio": "change.mp3"
+    },
+    {
+      "id": "moon",
+      "art": "art4.png",
+      "text": "明月啊，你什么时候才能照着我回家呢？",
+      "focus": "何时",
+      "night": true,
+      "ripple": [
+        0.82,
+        0.59
+      ],
+      "glow": [
+        0.81,
+        0.19
+      ],
+      "effect": "river",
+      "chapter": "明月与思乡",
+      "head": "把心事说给月亮听",
+      "board": [
+        "明月何时照我还。",
+        "还　huán　回去"
+      ],
+      "audio": "moon.mp3"
+    },
+    {
+      "id": "beat",
+      "art": "art1.png",
+      "text": "我们一起读。每句七个字，可以这样停顿。",
+      "night": true,
+      "ripple": [
+        0.79,
+        0.55
+      ],
+      "glow": [
+        0.793,
+        0.15
+      ],
+      "motion": "river",
+      "chapter": "跟读",
+      "head": "慢慢读",
+      "board": [
+        "明月／何时／照我还",
+        "轻轻地问一问月亮"
+      ],
+      "audio": "beat.mp3"
+    },
+    {
+      "id": "follow",
+      "art": "art1.png",
+      "night": true,
+      "ripple": [
+        0.79,
+        0.55
+      ],
+      "glow": [
+        0.793,
+        0.15
+      ],
+      "motion": "river"
+    },
+    {
+      "id": "try",
+      "art": "art0.png",
+      "text": "现在，看图背一背。每句只留下开头两个字。",
+      "chapter": "看图背诵",
+      "head": "看图背诵",
+      "board": [
+        "给你两个字",
+        "试着背完整句"
+      ],
+      "audio": "try.mp3"
+    },
+    {
+      "id": "quiz",
+      "art": "art0.png",
+      "hold": 4.9,
+      "motion": "none"
+    },
+    {
+      "id": "review",
+      "art": "art0.png",
+      "text": "对照原诗，看看你背对了吗？",
+      "gap": 4.7,
+      "motion": "petals",
+      "chapter": "核对原诗",
+      "audio": "finish.mp3"
+    }
+  ],
+  "tips": [
+    "{blank+4.6} 暂停，试填一个字，再比较江岸的颜色。",
+    "{quiz_1} 看图背诵。"
+  ],
+  "credits": "水墨插画由 ImageGen 辅助创作，女声由豆包语音合成，配乐与动态效果由程序制作。",
+  "social": {
+    "portrait": "art7.png",
+    "red_cover": "春风又绿江南岸",
+    "dy_cover": "一个字，让你看见春风",
+    "red": "教《泊船瓜洲》，我把春色藏起来了\n\n春风又＿江南岸。你想填什么？\n\n{blank+4.6} 可以暂停，听听孩子的答案。读到王安石选的那个字，柳梢和江岸才有了颜色。\n\n{quiz_1} 一起看图背诗。\n\n#泊船瓜洲 #六年级语文 #古诗词诵读",
+    "douyin": "春风又到江南岸，春风又过江南岸。都读得通。那为什么偏偏是“绿”？看一看柳梢，你就懂了。\n\n#泊船瓜洲 #水墨古诗课",
+    "pinned": "如果让你画春风，你会画什么？"
+  }
+}

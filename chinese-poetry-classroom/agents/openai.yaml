@@ -1,0 +1,4 @@
+interface:
+  display_name: "水墨古诗课堂"
+  short_description: "制作小学古诗水墨课件、注音朗读视频和小红书、抖音发布素材"
+  default_prompt: "请用 $chinese-poetry-classroom 制作一期《望庐山瀑布》水墨古诗课，附注音朗读版和两平台文案、封面。"
